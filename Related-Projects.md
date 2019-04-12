@@ -1,4 +1,18 @@
+# Dublin Core Application Profile (DCAP)
+
+Dublin Core Application Profiles were based on the [Dublin Core Abstract Model](http://www.dublincore.org/specifications/dublin-core/abstract-model/) and the [Singapore Framework](http://dublincore.org/documents/singapore-framework/).
+
+The general model of application profiles was described in the Singapore framework. This modeled the building blocks of a profile with an aim to maximize reusability. 
+
+![](https://github.com/dcmi/dcap/blob/master/prior_art/singapore-framework.png)
+
+One implementation step was the creation of a constraint languaged, the [Description Set Profile (DSP)](http://www.dublincore.org/specifications/dublin-core/dc-dsp/), that contained the detailed, and potentially machine-actionable, description of the "things" the profile would describe and the terms used to describe them.
+
+![](http://www.dublincore.org/specifications/dublin-core/dc-dsp/2008-03-31/dsp-uml.png)
+
 ##  BIBFRAME
+
+The BIBFRAME project has developed two online profile editors. These allow you to modify existing profiles or to create a profile "from scratch." To some extent they favor the creation of profiles of the BIBFRAME vocabulary, but might be usable for other profiles as well.
 
 ### LoC Profile editor
   1. [Create new profile](http://bibframe.org/profile-edit/#/profile/create)
