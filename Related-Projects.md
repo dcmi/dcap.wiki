@@ -1,3 +1,8 @@
+On this page:
+1. [Dublin Core AP](dublin-core-application-profile-dcap)
+1. [BIBFRAME](bibframe)
+1. [W3C DCAT Profiles](w3c-dcat-profiles)
+
 # Dublin Core Application Profile (DCAP)
 
 Dublin Core Application Profiles were based on the [Dublin Core Abstract Model](http://www.dublincore.org/specifications/dublin-core/abstract-model/) and the [Singapore Framework](http://dublincore.org/documents/singapore-framework/).
