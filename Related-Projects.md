@@ -10,14 +10,20 @@ One implementation step was the creation of a constraint languaged, the [Descrip
 
 ![](http://www.dublincore.org/specifications/dublin-core/dc-dsp/2008-03-31/dsp-uml.png)
 
-##  BIBFRAME
+#  BIBFRAME
 
 The BIBFRAME project has developed two online profile editors. These allow you to modify existing profiles or to create a profile "from scratch." To some extent they favor the creation of profiles of the BIBFRAME vocabulary, but might be usable for other profiles as well.
 
-### LoC Profile editor
+## LoC Profile editor
   1. [Create new profile](http://bibframe.org/profile-edit/#/profile/create)
   1. [Profile list](http://bibframe.org/profile-edit/#/profile/list)
 
-### Stanford Profile editor (synopia)
+## Stanford Profile editor (synopia)
 1. [Sinopia home page](https://sinopia.io/)
 2. [Sinopia profile editor](https://profile-editor.sinopia.io/#/profile/sinopia)
+
+# W3C DCAT Profiles
+
+1. [Round up of definitions of profiles](https://www.w3.org/2017/dxwg/wiki/ProfileContext)
+1. [DCAT profile "part" description vocabulary](https://w3c.github.io/dxwg/profilesont/)
+
