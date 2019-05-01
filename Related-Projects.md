@@ -2,6 +2,7 @@ On this page:
 1. [Dublin Core AP](dublin-core-application-profile-dcap)
 1. [BIBFRAME](bibframe)
 1. [W3C DCAT Profiles](w3c-dcat-profiles)
+1. [Readings](Readings)
 
 # Dublin Core Application Profile (DCAP)
 
@@ -32,3 +33,6 @@ The BIBFRAME project has developed two online profile editors. These allow you t
 1. [Round up of definitions of profiles](https://www.w3.org/2017/dxwg/wiki/ProfileContext)
 1. [DCAT profile "part" description vocabulary](https://w3c.github.io/dxwg/profilesont/)
 
+# Readings
+
+1. [Warwick Framework](http://dlib.org/dlib/july96/lagoze/07lagoze.html), 1996
