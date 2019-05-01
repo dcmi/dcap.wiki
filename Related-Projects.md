@@ -1,8 +1,8 @@
 On this page:
-1. [Dublin Core AP](dublin-core-application-profile-dcap)
-1. [BIBFRAME](bibframe)
-1. [W3C DCAT Profiles](w3c-dcat-profiles)
-1. [Readings](readings)
+1. [Dublin Core AP](#dublin-core-application-profile-dcap)
+1. [BIBFRAME](#bibframe)
+1. [W3C DCAT Profiles](#w3c-dcat-profiles)
+1. [Readings](#readings)
 
 # Dublin Core Application Profile (DCAP)
 
