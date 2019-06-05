@@ -1,5 +1,6 @@
 On this page:
 1. [Dublin Core AP](#dublin-core-application-profile-dcap)
+1. [RDF AP Requirements](#rdf-ap-requirements)
 1. [BIBFRAME](#bibframe)
 1. [YAMA](#yama)
 1. [W3C DCAT Profiles](#w3c-dcat-profiles)
@@ -16,6 +17,10 @@ The general model of application profiles was described in the Singapore framewo
 One implementation step was the creation of a constraint languaged, the [Description Set Profile (DSP)](http://www.dublincore.org/specifications/dublin-core/dc-dsp/), that contained the detailed, and potentially machine-actionable, description of the "things" the profile would describe and the terms used to describe them.
 
 ![](http://www.dublincore.org/specifications/dublin-core/dc-dsp/2008-03-31/dsp-uml.png)
+
+# RDF AP Requirements
+
+A Dublin Core project developed [RDF AP Requirements](https://github.com/dcmi/repository/blob/master/wikis_pre2016/architecture/mediawiki/RDF_Application_Profiles/Requirements.md) for an application profile with an emphasis on RDF as the base model. There are specific lists for requirements for classes, properties and values, as well as some general requirements.
 
 #  BIBFRAME
 
