@@ -35,7 +35,7 @@ The BIBFRAME project has developed two online profile editors. These allow you t
 2. [Sinopia profile editor](https://profile-editor.sinopia.io/#/profile/sinopia)
 
 # YAMA
-"Yet Another Metadata Application Profile" ([YAMA](http://purl.org/yama/spec/latest)) is a YAML-based "preprocessor to create standard metadata application profile formats". It relies on versioning to allow appropriate processing of profiles and validation of profiles. It makes use of concepts introduced in the Dublin Core Application Profiles: descriptions and statements. 
+"Yet Another Metadata Application Profile" ([YAMA](https://nishad.github.io/yama/spec/latest/)) is a YAML-based "preprocessor to create standard metadata application profile formats". It relies on versioning to allow appropriate processing of profiles and validation of profiles. It makes use of concepts introduced in the Dublin Core Application Profiles: descriptions and statements. 
 
 # W3C DCAT Profiles
 
