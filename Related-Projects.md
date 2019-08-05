@@ -3,6 +3,7 @@ On this page:
 1. [RDF AP Requirements](#rdf-ap-requirements)
 1. [BIBFRAME](#bibframe)
 1. [RDA profiles](#resource-description-and-access-rda)
+1. [Digital Public Library of America (DPLA)](#digital-public-library-of-america-dpla)
 1. [YAMA](#yama)
 1. [W3C DCAT Profiles](#w3c-dcat-profiles)
 1. [Readings](#readings)
@@ -38,6 +39,9 @@ The BIBFRAME project has developed two online profile editors. These allow you t
 # Resource Description and Access (RDA)
 
 ## [EURIG Application Profile (PDF)](https://d-nb.info/1186104252/34)
+
+# Digital Public Library of America (DPLA)
+[Metadata Application Profile - PDF](https://pro.dp.la/hubs/metadata-application-profile)
 
 # YAMA
 "Yet Another Metadata Application Profile" ([YAMA](https://nishad.github.io/yama/spec/latest/)) is a YAML-based "preprocessor to create standard metadata application profile formats". It relies on versioning to allow appropriate processing of profiles and validation of profiles. It makes use of concepts introduced in the Dublin Core Application Profiles: descriptions and statements. 
