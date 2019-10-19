@@ -6,6 +6,7 @@ On this page:
 1. [Digital Public Library of America (DPLA)](#digital-public-library-of-america-dpla)
 1. [YAMA](#yama)
 1. [W3C DCAT Profiles](#w3c-dcat-profiles)
+1. [CEDAR Metadata](cedar-metadata)
 1. [Readings](#readings)
 
 # Dublin Core Application Profile (DCAP)
@@ -50,6 +51,14 @@ The BIBFRAME project has developed two online profile editors. These allow you t
 
 1. [Round up of definitions of profiles](https://www.w3.org/2017/dxwg/wiki/ProfileContext)
 1. [DCAT profile "part" description vocabulary](https://w3c.github.io/dxwg/profilesont/)
+
+# CEDAR Metadata
+
+"Our approach centers on the use of metadata templates, which define the data elements needed to describe particular types of biomedical experiments. The templates include controlled terms and synonyms for specific data elements.  CEDAR uses a library of such templates to help scientists submit annotated datasets to appropriate online data repositories."
+
+The Workbench has an interface for the creation of metadata. While not specifically about profiles, this could be used for the creation of profiles. What we are calling entities or descriptions they call "elements" and statements are "fields".
+
+1. [CEDAR Workbench](https://metadatacenter.org/)
 
 # Readings
 
