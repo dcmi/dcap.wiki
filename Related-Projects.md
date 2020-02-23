@@ -3,6 +3,7 @@ On this page:
 1. [RDF AP Requirements](#rdf-ap-requirements)
 1. [BIBFRAME](#bibframe)
 1. [RDA profiles](#resource-description-and-access-rda)
+1. [ContentDM](#contentdm)
 1. [Digital Public Library of America (DPLA)](#digital-public-library-of-america-dpla)
 1. [YAMA](#yama)
 1. [W3C DCAT Profiles](#w3c-dcat-profiles)
@@ -40,6 +41,15 @@ The BIBFRAME project has developed two online profile editors. These allow you t
 # Resource Description and Access (RDA)
 
 ## [EURIG Application Profile (PDF)](https://d-nb.info/1186104252/34)
+
+# ContentDM
+
+ContentDM is an OCLC metadata creation product that uses a single-resource model. This means that there are no separate entities, just a single entity that is described by the metadata. It primarily uses Dublin Core terms. Here are some links to documentation for some projects using ContentDM:
+
+1. [University of Washington](https://www.lib.washington.edu/cams/mig/advice)
+1. [Utah State University](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=1285&context=lib_pubs)
+1. [Hamilton Library - comparing ContentDM, DC Terms, MARC](https://elib.hamilton.edu/mapping-contentdm-metadata-dublin-core)
+1. [Webjunction - best practices for sharing](https://www.webjunction.org/content/dam/WebJunction/Documents/webjunction/BPG19.pdf)
 
 # Digital Public Library of America (DPLA)
 [Metadata Application Profile - PDF](https://pro.dp.la/hubs/metadata-application-profile)
