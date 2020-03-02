@@ -44,7 +44,7 @@ The BIBFRAME project has developed two online profile editors. These allow you t
 
 # ContentDM
 
-ContentDM is an OCLC metadata creation product that uses a single-resource model. This means that there are no separate entities, just a single entity that is described by the metadata. It primarily uses Dublin Core terms. Here are some links to documentation for some projects using ContentDM:
+[ContentDM](https://www.oclc.org/en/contentdm.html) is an OCLC metadata creation product that uses a single-resource model. This means that there are no separate entities, just a single entity that is described by the metadata. It primarily uses Dublin Core terms. Here are some links to documentation for some projects using ContentDM:
 
 1. [University of Washington](https://www.lib.washington.edu/cams/mig/advice)
 1. [Utah State University](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=1285&context=lib_pubs)
