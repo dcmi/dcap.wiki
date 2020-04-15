@@ -40,7 +40,8 @@ The BIBFRAME project has developed two online profile editors. These allow you t
 
 # Resource Description and Access (RDA)
 
-## [EURIG Application Profile (PDF)](https://d-nb.info/1186104252/34)
+1. [Report of the RDA Application Profiles Working Group](http://www.rda-rsc.org/sites/all/files/Interim%20Report%20of%20the%20RDA%20Working%20Group%20on%20Application%20Profiles.pdf)
+1. [EURIG Application Profile (PDF)](https://d-nb.info/1186104252/34)
 
 # ContentDM
 
